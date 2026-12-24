@@ -1,0 +1,10 @@
+##fileformat=VCFv4.2
+##reference=GRCh38
+##INFO=<ID=DP,Number=1,Type=Integer,Description="Read Depth">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	SAMPLE1
+chr1	101	.	A	G	60	PASS	DP=35	GT	0/1
+chr1	205	.	C	T	25	PASS	DP=20	GT	0/1
+chr2	310	.	G	A	50	LowQual	DP=40	GT	0/1
+chr3	450	.	T	C	45	PASS	DP=5	GT	0/1
+chr5	520	.	A	AT	80	PASS	DP=50	GT	0/1
+chr7	700	.	C	G	35	PASS	DP=15	GT	1/1

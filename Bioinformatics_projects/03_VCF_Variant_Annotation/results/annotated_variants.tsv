@@ -1,0 +1,6 @@
+CHROM	POS	REF	ALT	QUAL	FILTER	GENE	CONSEQUENCE
+chr1	101	A	G	60	PASS	BRCA1	missense_variant
+chr1	205	C	T	55	PASS	TP53	synonymous_variant
+chr2	310	G	A	50	PASS	EGFR	missense_variant
+chr3	450	T	C	45	PASS	APC	stop_gained
+chr5	520	A	AT	80	PASS	CFTR	frameshift_variant

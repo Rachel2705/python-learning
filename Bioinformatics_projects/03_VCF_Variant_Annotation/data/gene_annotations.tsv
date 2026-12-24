@@ -1,0 +1,6 @@
+CHROM	POS	REF	ALT	GENE	CONSEQUENCE
+chr1	101	A	G	BRCA1	missense_variant
+chr1	205	C	T	TP53	synonymous_variant
+chr2	310	G	A	EGFR	missense_variant
+chr3	450	T	C	APC	stop_gained
+chr5	520	A	AT	CFTR	frameshift_variant

@@ -1,0 +1,9 @@
+METRIC	VALUE
+Total_Reads	6
+Mapped_Reads	4
+Unmapped_Reads	2
+Duplicate_Reads	1
+Mapping_Percentage	66.67
+Average_MAPQ	52.5
+Mapped_MAPQ_0_Reads	0
+Mapped_MAPQ_60_Reads	2

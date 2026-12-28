@@ -1,0 +1,6 @@
+CHROM	POS	REF	ALT	GENE	CONSEQUENCE	PRIORITY
+chr2	310	G	A	EGFR	frameshift_variant	HIGH
+chr3	450	T	C	APC	stop_gained	HIGH
+chr5	520	A	AT	CFTR	frameshift_variant	HIGH
+chr1	101	A	G	BRCA1	missense_variant	MODERATE
+chr1	205	C	T	TP53	synonymous_variant	LOW
